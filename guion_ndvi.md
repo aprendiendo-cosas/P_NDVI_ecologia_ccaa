@@ -322,11 +322,13 @@ Para facilitarte las cosas he creado [este](https://github.com/aprendiendo-cosas
       + La respuesta a todas estas preguntas está relacionada con el concepto de "cambio de usos del suelo" y también con las consecuencias que el cambio climático empieza a tener en nuestra zona. 
    
 
+## 6 Preguntas para evaluación continua del desarrollo de la práctica
+
+En [este](https://script.google.com/macros/s/AKfycbx40ta7IJmMVeXYW7RwXiektBtsGzFAFNYAxcf2Izp5eJpFrMd2FJS-3m9JRXluxxdA1w/exec) formulario tienes una serie de preguntas sobre la práctica. Para la primera necesitarás incorporar [esta](https://github.com/aprendiendo-cosas/P_NDVI_ecologia_ccaa/raw/main/geoinfo/ejercicio_practica_NDVI.zip) capa poligonal al proyecto con el que hemos trabajado en el punto anterior. Contesta a todas las preguntas lo mejor que puedas. 
 
 
 
-
-## 6 Aplicación de lo visto en la práctica al trabajo de los ecosistemas de Sierra Nevada
+## 7 Aplicación de lo visto en la práctica al trabajo de los ecosistemas de Sierra Nevada
 
 Esta sección es la que tendrás que trabajar en casa. Se trata, como en otras prácticas, de aplicar lo visto en clase al trabajo que tenemos que realizar sobre los ecosistemas de Sierra Nevada. En esta ocasión extraeremos de las capas obtenidas la siguiente información para cada ecosistema:
 
